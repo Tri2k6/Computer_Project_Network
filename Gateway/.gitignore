@@ -4,12 +4,19 @@ package-lock.json
 
 # Build output
 dist/
+bin/
 *.js.map
 
 # Environment variables
+.env
+.env.*
+!.env.example
 
-# SSL Certificates (should not be committed)
+# SSL Certificates (generate locally; never commit private keys)
 *.pem
+*.key
+*.cert
+*.crt
 
 # Data files
 data/*.json
@@ -33,4 +40,3 @@ logs/
 
 # TypeScript
 *.tsbuildinfo
-
